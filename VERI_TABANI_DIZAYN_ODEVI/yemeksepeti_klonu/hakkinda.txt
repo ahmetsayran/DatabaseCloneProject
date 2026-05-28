@@ -1,0 +1,19 @@
+Bu proje Yemeksepeti yemek sipariş platformunu referans almaktadır.
+
+Kullanıcıların yakınlarındaki restoranları görüntüleyebildiği,
+menüden ürün seçip sipariş verebildiği, kurye takibi yapabildiği
+ve değerlendirme bırakabildiği bir online yemek sipariş
+platformunun veritabanı tasarımını içerir.
+
+Tablolar:
+- users: platforma kayıtlı kullanıcılar
+- addresses: kullanıcı adres bilgileri
+- restaurants: restoranlar
+- categories: yemek kategorileri (pizza, burger vb.)
+- restaurant_categories: restoran - kategori ilişkisi
+- menu_items: menü ürünleri
+- couriers: kuryeler
+- orders: siparişler
+- order_items: sipariş içeriği
+- reviews: restoran değerlendirmeleri
+- coupons: indirim kuponları

@@ -1,0 +1,16 @@
+Bu proje Airbnb kısa süreli konaklama platformunu referans almaktadır.
+
+Ev sahiplerinin mülklerini listeleyebildiği, kiracıların rezervasyon
+yapabildiği, ödeme gerçekleştirebildiği ve yorum bırakabildiği
+bir konaklama platformunun veritabanı tasarımını içerir.
+
+Tablolar:
+- users: hem ev sahibi hem kiracı olabilen kullanıcılar
+- properties: kiralık mülk ilanları
+- property_images: mülklere ait fotoğraflar
+- amenities: mülk özellikleri (wifi, havuz vb.)
+- property_amenities: mülk - özellik ilişkisi
+- bookings: rezervasyonlar
+- reviews: kullanıcı değerlendirmeleri
+- payments: ödemeler
+- wishlists: kaydedilen ilanlar

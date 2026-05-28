@@ -1,0 +1,16 @@
+Bu proje Spotify müzik platformunu referans almaktadır.
+
+Kullanıcıların şarkı dinleyebildiği, çalma listesi oluşturabildiği,
+sanatçıları takip edebildiği ve beğendiği şarkıları kaydetebildiği
+bir müzik streaming platformunun veritabanı tasarımını içerir.
+
+Tablolar:
+- users: platforma kayıtlı kullanıcılar
+- artists: sanatçılar
+- albums: albümler
+- songs: şarkılar
+- playlists: çalma listeleri
+- playlist_songs: çalma listesi - şarkı ilişkisi
+- user_follows_artist: kullanıcı - sanatçı takip ilişkisi
+- liked_songs: kullanıcının beğendiği şarkılar
+- listening_history: dinleme geçmişi
